@@ -224,7 +224,7 @@ display: none;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-image: url(../../images/ff.jpg) ;
+    background-image: url(../images/ff.jpg) ;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
